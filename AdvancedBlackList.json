@@ -1,0 +1,99 @@
+{
+  "Overclocked": {
+    "Semi-Auto Rifles": [
+      "ADAR 2-15", "TX-15 DML", "RFB", "VPO-101 Vepr-Hunter", "VPO-136 Vepr-KM", "VPO-209", "OP-SKS", "SKS", "AK-545", "AK-545 Short", "SVT-40"
+    ],
+    "Bolt Action Rifles": [
+      "M700", "T-5000M", "DVL-10", "Mosin Infantry", "Mosin Sniper", "SV-98", "AXMC", "Mk-18 Mjölnir", "TRG M10", "VPO-215"
+    ],
+    "Marksman Rifles": [
+      "RSASS", "SR-25", "M1A", "G28", "SVDS"
+    ],
+    "Pistols": [
+      "Glock 17", "Glock 19X", "M9A3", "M45A1", "M1911A1", "P226R", "PL-15", "FN 5-7", "SR-1MP", "USP .45", "TT", "TT Gold", "PM", "PM (t)", "PB", "MP-443 Grach", "Desert Eagle L5 .357", "Desert Eagle L5 .50 AE", "Desert Eagle L6", "Desert Eagle Mk XIX", "CR 50DS", "CR 200DS", "RSh-12", "MTs-255-12"
+    ],
+    "Pump Shotguns": [
+      "590A1", "M870", "MP-133", "KS-23M", "M3 Super 90", "MP-153", "MP-155", "TOZ-106"
+    ]
+  },
+  "Light Machine Gun": {
+    "Semi-Auto Rifles": [
+      "ADAR 2-15", "TX-15 DML", "RFB", "VPO-101 Vepr-Hunter", "VPO-136 Vepr-KM", "VPO-209", "OP-SKS", "SKS", "AK-545", "AK-545 Short", "SVT-40"
+    ],
+    "Bolt Action Rifles": [
+      "M700", "T-5000M", "DVL-10", "Mosin Infantry", "Mosin Sniper", "SV-98", "AXMC", "Mk-18 Mjölnir", "TRG M10", "VPO-215"
+    ],
+    "Marksman Rifles": [
+      "RSASS", "SR-25", "M1A", "G28", "SVDS"
+    ],
+    "Pistols": [
+      "Glock 17", "Glock 19X", "M9A3", "M45A1", "M1911A1", "P226R", "PL-15", "FN 5-7", "SR-1MP", "USP .45", "TT", "TT Gold", "PM", "PM (t)", "PB", "MP-443 Grach", "Desert Eagle L5 .357", "Desert Eagle L5 .50 AE", "Desert Eagle L6", "Desert Eagle Mk XIX", "CR 50DS", "CR 200DS", "RSh-12", "MTs-255-12"
+    ],
+    "Pump Shotguns": [
+      "590A1", "M870", "MP-133", "KS-23M", "M3 Super 90", "MP-153", "MP-155", "TOZ-106"
+    ]
+  },
+  "Shotgun": {
+    "Assault Rifles": [
+      "M4A1", "HK 416A5", "FN SCAR-L", "FN SCAR-H", "AK-12", "AK-74", "AK-74M", "AK-74N", "AK-105", "AKM", "AKMN", "AKMS", "AKMSN", "AK-101", "AK-102", "AK-103", "AK-104", "AKS-74U", "AKS-74UN", "AKS-74UB", "AKS-74", "AKS-74N", "AS VAL", "VSS Vintorez", "MDR 5.56x45", "MDR 7.62x51", "G36", "MCX .300 BLK", "SPEAR 6.8", "Mk47", "RD-704", "SA-58", "AUG A1", "AUG A3"
+    ],
+    "SMG": [
+      "MP5", "MP5K-N", "MP7A1", "MP7A2", "MP9", "MP9-N", "MPX", "P90", "UMP 45", "Vector 9x19", "Vector .45ACP", "PP-19-01", "PP-91 Kedr", "PP-91-01 Kedr-B", "PP-9 Klin", "PPSh-41", "SR-2M", "STM-9", "UZI", "UZI PRO Pistol", "UZI PRO SMG"
+    ],
+    "LMG": [
+      "PKM", "PKP", "RPK-16", "RPD", "RPDN", "M60E6", "Mk 43 Mod 1"
+    ],
+    "Carbines": [
+      "OP-SKS", "SKS", "VPO-136 Vepr-KM", "VPO-209", "VPO-101 Vepr-Hunter", "RFB", "ADAR 2-15", "TX-15 DML", "AK-545", "AK-545 Short", "SVT-40", "SR-3M", "9A-91", "VSK-94", "AVT-40"
+    ],
+    "Bolt Action Rifles": [
+      "M700", "T-5000M", "DVL-10", "Mosin Infantry", "Mosin Sniper", "SV-98", "AXMC", "Mk-18 Mjölnir", "TRG M10", "VPO-215"
+    ],
+    "Marksman Rifles": [
+      "RSASS", "SR-25", "M1A", "G28", "SVDS"
+    ],
+    "Pistols": [
+      "Glock 17", "Glock 18C", "Glock 19X", "M9A3", "M45A1", "M1911A1", "P226R", "PL-15", "FN 5-7", "SR-1MP", "USP .45", "TT", "TT Gold", "PM", "PM (t)", "PB", "APS", "APB", "MP-443 Grach", "Desert Eagle L5 .357", "Desert Eagle L5 .50 AE", "Desert Eagle L6", "Desert Eagle Mk XIX", "CR 50DS", "CR 200DS", "RSh-12", "MTs-255-12"
+    ]
+  },
+  "Speedy": {
+    "Semi-Auto Rifles": [
+      "ADAR 2-15", "TX-15 DML", "RFB", "VPO-101 Vepr-Hunter", "VPO-136 Vepr-KM", "VPO-209", "OP-SKS", "SKS", "AK-545", "AK-545 Short", "SVT-40"
+    ],
+    "Bolt Action Rifles": [
+      "M700", "T-5000M", "DVL-10", "Mosin Infantry", "Mosin Sniper", "SV-98", "AXMC", "Mk-18 Mjölnir", "TRG M10", "VPO-215"
+    ],
+    "Marksman Rifles": [
+      "RSASS", "SR-25", "M1A", "G28", "SVDS"
+    ],
+    "Pistols": [
+      "Glock 17", "Glock 19X", "M9A3", "M45A1", "M1911A1", "P226R", "PL-15", "FN 5-7", "SR-1MP", "USP .45", "TT", "TT Gold", "PM", "PM (t)", "PB", "MP-443 Grach", "Desert Eagle L5 .357", "Desert Eagle L5 .50 AE", "Desert Eagle L6", "Desert Eagle Mk XIX", "CR 50DS", "CR 200DS", "RSh-12", "MTs-255-12"
+    ],
+    "Pump Shotguns": [
+      "590A1", "M870", "MP-133", "KS-23M", "M3 Super 90", "MP-153", "MP-155", "TOZ-106"
+    ]
+  },
+  "No-Bolt": {
+    "Assault Rifles": [
+      "M4A1", "HK 416A5", "FN SCAR-L", "FN SCAR-H", "AK-12", "AK-74", "AK-74M", "AK-74N", "AK-105", "AKM", "AKMN", "AKMS", "AKMSN", "AK-101", "AK-102", "AK-103", "AK-104", "AKS-74U", "AKS-74UN", "AKS-74UB", "AKS-74", "AKS-74N", "AS VAL", "VSS Vintorez", "MDR 5.56x45", "MDR 7.62x51", "G36", "MCX .300 BLK", "SPEAR 6.8", "Mk47", "RD-704", "SA-58", "AUG A1", "AUG A3"
+    ],
+    "SMG": [
+      "MP5", "MP5K-N", "MP7A1", "MP7A2", "MP9", "MP9-N", "MPX", "P90", "UMP 45", "Vector 9x19", "Vector .45ACP", "PP-19-01", "PP-91 Kedr", "PP-91-01 Kedr-B", "PP-9 Klin", "PPSh-41", "SR-2M", "STM-9", "UZI", "UZI PRO Pistol", "UZI PRO SMG"
+    ],
+    "LMG": [
+      "PKM", "PKP", "RPK-16", "RPD", "RPDN", "M60E6", "Mk 43 Mod 1"
+    ],
+    "Carbines": [
+      "OP-SKS", "SKS", "VPO-136 Vepr-KM", "VPO-209", "VPO-101 Vepr-Hunter", "RFB", "ADAR 2-15", "TX-15 DML", "AK-545", "AK-545 Short", "SVT-40", "SR-3M", "9A-91", "VSK-94", "AVT-40"
+    ],
+    "Marksman Rifles": [
+      "RSASS", "SR-25", "M1A", "G28", "SVDS"
+    ],
+    "Pistols": [
+      "Glock 17", "Glock 18C", "Glock 19X", "M9A3", "M45A1", "M1911A1", "P226R", "PL-15", "FN 5-7", "SR-1MP", "USP .45", "TT", "TT Gold", "PM", "PM (t)", "PB", "APS", "APB", "MP-443 Grach", "Desert Eagle L5 .357", "Desert Eagle L5 .50 AE", "Desert Eagle L6", "Desert Eagle Mk XIX", "CR 50DS", "CR 200DS", "RSh-12", "MTs-255-12"
+    ],
+    "Shotguns": [
+      "590A1", "M870", "MP-133", "KS-23M", "M3 Super 90", "MP-153", "MP-155", "TOZ-106", "AA-12 Gen 1", "AA-12 Gen 2", "Saiga-12K FA", "Saiga-12K"
+    ]
+  }
+}
